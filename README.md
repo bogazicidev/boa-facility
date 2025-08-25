@@ -4,6 +4,8 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-1.0.0-orange.svg)](https://github.com/yourusername/BOA-Facility)
 
+https://github.com/user-attachments/assets/7996460e-b1ca-4bed-bbe4-580863eda3fb
+
 **Framework bağımsız, conflict-proof ve optimize edilmiş FiveM facility giriş/çıkış scripti.**
 
 ## 📋 Özellikler
@@ -113,3 +115,4 @@ Herhangi bir sorun yaşarsanız:
 ---
 
 ⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
+
